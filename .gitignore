@@ -1,0 +1,12 @@
+node_modules/
+package-lock.json
+.DS_Store
+.env
+.vscode/
+*.log
+*.swp
+*.swo
+dist/
+build/
+.idea/
+*.iml
